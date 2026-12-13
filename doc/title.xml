@@ -1,15 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-
-<!DOCTYPE Book SYSTEM "gapdoc.dtd"
-    [<!ENTITY IntPic "<Alt Not='Text'><URL
-    Text='IntPic'>https://gap-packages.github.io/intpic/</URL></Alt><Alt Only='Text'><Package>IntPic</Package></Alt>">]
->
-
-<!-- Documentation to the IntPic package. -->
-
-<Book Name="IntPic">
-  
-  <TitlePage>
+<TitlePage>
     <Title>&IntPic;</Title>
     <Subtitle>A &GAP; package for drawing sets of integers</Subtitle>
   <Version> Version <#Include SYSTEM "../version">
@@ -52,29 +41,3 @@
 <P/>I acknowledge also partial supported by the projects MTM2014-55367-P andMTM2017-84890-P, funded by Ministerio de Economía y Competitividad (Spain) and Fondo Europeo de Desarrollo Regional FEDER.
     </Acknowledgements>
   </TitlePage>
-  
-  <TableOfContents/>
-  
-  <Body>
-
-<#Include SYSTEM "intro.xml">
-
-<#Include SYSTEM "functions.xml">
-
-<#Include SYSTEM "colors.xml">
-
-<#Include SYSTEM "visualisation.xml">
-
-<#Include SYSTEM "options.xml">
-
-<#Include SYSTEM "routines_for_NS.xml">
-
-</Body>
-
-<Bibliography Databases="IntPic" />
-<TheIndex/>
-
-</Book>
-  
-<!-- ==================================================================== -->
-

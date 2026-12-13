@@ -3,7 +3,7 @@ InstallGlobalFunction(IntPicMakeDoc,
 function()
   SetGapDocLaTeXOptions(rec(EarlyExtraPreamble:="\\usepackage{graphicx}\n\\usepackage{pgf}\n\\usepackage{tikz}\n\\usepgfmodule{plot}\n\\usepgflibrary{plothandlers}\n\\usetikzlibrary{shapes.geometric}\n\\usetikzlibrary{shadings}"));
 MakeGAPDocDoc(Concatenation(PackageInfo("intpic")[1]!.
-          InstallationPath, "/doc"), "IntPic.xml",
+          InstallationPath, "/doc"), "_main.xml",
           ["../PackageInfo.g"], "IntPic",     "MathJax");;
 end);
 #######################################################################
