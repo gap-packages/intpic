@@ -82,7 +82,7 @@ gap> tkz := IP_TikzArrayOfIntegers(rg,flen,rec( colors := cls,highlights:=arr));
       The following example uses the 
       <Alt Not='Text'>
         <URL
-   Text='NumericalSgps'>http://www.fc.up.pt/cmup/mdelgado/numericalsgps</URL>
+   Text='NumericalSgps'>https://gap-packages.github.io/numericalsgps/</URL>
       </Alt>
       <Alt Only='Text'>
         <Package>NumericalSgps</Package>
