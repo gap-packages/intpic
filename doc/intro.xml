@@ -11,7 +11,7 @@
 <!--      When used in conjunction with the package <Package>IntPic</Package> <Cite Key="DelgadoEgri-NagyMitchellPfeiffer2012-Viz"></Cite>, &IntPic; provides an immediate visualization.-->
     <P />
     &IntPic; grew up from my will to have a pictorial view of some sets of integers. I wanted, in particular, get a pictorial view of the results produced by the <Alt Not='Text'><URL
-   Text='NumericalSgps'>http://www.fc.up.pt/cmup/mdelgado/numericalsgps</URL></Alt><Alt Only='Text'><Package>NumericalSgps</Package></Alt> package <Cite Key="DelgadoGarcia-SanchezMorais:numericalsgps"></Cite>. Effort has then been made to serve a slightly more general purpose.
+   Text='NumericalSgps'>https://gap-packages.github.io/numericalsgps/</URL></Alt><Alt Only='Text'><Package>NumericalSgps</Package></Alt> package <Cite Key="DelgadoGarcia-SanchezMorais:numericalsgps"></Cite>. Effort has then been made to serve a slightly more general purpose.
     For instance, if the user wants to have a pictorial idea of how many primes there are between 800 and 1000, or show it to his students and, perhaps, which among these primes are twin primes, he will probably be happy by producing a picture like the following
     <P />
     
@@ -57,7 +57,7 @@
     If the &IntPic; package was obtained as a part of the &GAP; distribution from the <Q>Download</Q> section of the &GAP; website, you may proceed to Section <Ref Sect="loading"/>. Alternatively, the &IntPic; package may be installed using a separate archive, for example, for an update or an installation in a non-default location  (see <Ref Sect="GAP Root Directories" BookName="ref"/>).
     <P/>
     
-    Below we describe the installation procedure for the <File>.tar.gz</File> archive format, which can be obtained from <URL>http://cmup.fc.up.pt/cmup/mdelgado/intpic/</URL>. Installation using other archive formats or non UNIX-like systems is performed in a similar way.
+    Below we describe the installation procedure for the <File>.tar.gz</File> archive format, which can be obtained from <URL>https://gap-packages.github.io/intpic/</URL>. Installation using other archive formats or non UNIX-like systems is performed in a similar way.
     <P/>
     
     To install the &IntPic; package, unpack the archive file, which  should have a name of the form 
