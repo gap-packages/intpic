@@ -43,7 +43,7 @@ d]{88};&\n\\node[fill=red]{89};\\\\\n\\node[fill=green]{81};&\n\\node[fill=-re\
 d]{82};&\n\\node[fill=red]{83};&\n\\node[left color=-red,right color=green]{84\
 };&\n\\node[]{85};\\\\\n};\n\\end{tikzpicture}\n"
 ]]></Listing>
-This string can be used at the users wish. In particular, it can be sent to the standard output using the command <Ref Func="Print" BookName="ref"/>.
+This string can be used at the user's wish. In particular, it can be sent to the standard output using the command <Ref Func="Print" BookName="ref"/>.
     <Listing Type="The tikz code"><![CDATA[
 gap> Print(tkz);
 %tikz
@@ -66,7 +66,7 @@ line width=1pt,draw=black}]
 It can now be copied and pasted in a &LaTeX; document (having the appropriate packages in the preamble). See Chapter <Ref Chap="visualisation"/> for details and alternatives.
     <P />
     <!-- ###################################################### -->
-The next function uses the previous one, but is called with a simpler argument. It will hopefully be useful for simple drawings. The length of each row and the umber of columns varies. A compromise based on some experiments has been established in order to obtain not too large nor too high images.
+The next function uses the previous one, but is called with a simpler argument. It will hopefully be useful for simple drawings. The length of each row and the number of columns varies. A compromise based on some experiments has been established in order to obtain not too large nor too high images.
 <ManSection>
       <Heading>Tikz code for arrays, in a simplified way</Heading>
       <Description>
@@ -116,8 +116,8 @@ gap> tkz := IP_SimpleTikzArrayOfIntegers([d30,d40]);;
       <Description>
 The arguments <A>rep</A> and <A>pos</A> are booleans (<C>true</C> or <C>false</C>). When <A>rep</A> is <C>true</C> there is some repetition: the last column is equal to the first, but pushed down some rows. When <A>pos</A> is <C>true</C>, no rows below 0 are considered, (contradicting <A>depth</A>, if needed).
 <P/>
-        The first five arguments arguments <A>o, a, b,depth</A> and <A>height</A> are integers. What they represent is described in what follows. 
-        There is assigned some kind of a referential on the constructed table and the fist argument, <A>o</A>, stands for the origin.    
+        The first five arguments <A>o, a, b,depth</A> and <A>height</A> are integers. What they represent is described in what follows. 
+        There is assigned some kind of a referential on the constructed table and the first argument, <A>o</A>, stands for the origin.    
         A table with <A>b</A> columns (<M><A>b</A>+1</M> columns when <A>rep</A> is <C>true</C>) is constructed as follows. The row containing the origin is
 <List>
 <Item><M><A>o</A>+ [0..<A>b</A>-1]*<A>a</A></M>, if <A>rep</A> is <C>false</C>, <Emph>or</Emph></Item>

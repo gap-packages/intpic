@@ -16,7 +16,7 @@ of these sets.
 There is a manual in the sub-directory `doc` written using the GAP package
 gapdoc which contains several examples illustrating its usage. In particular,
 it is illustrated how the pictures produced (either the tizk code or the
-pictures in pdf) can b eeasily included in a LaTeX document.
+pictures in pdf) can be easily included in a LaTeX document.
 
 If you have used this package, please let me know by sending me an email. If
 you have any suggestion on how to improve it, I would very much appreciate if

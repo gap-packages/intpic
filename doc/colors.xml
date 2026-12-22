@@ -8,7 +8,7 @@
   
   The idea in what concerns the colors is the following: the reader is free to
   choose his colors (taking into account that the latex <Package>xcolor</Package> package is
-  used), but we try to make users life reasonably easy. He is allowed to choose
+  used), but we try to make users' life reasonably easy. He is allowed to choose
   tones. The default colors used by &IntPic; are not many, although (from our
   experience) sufficient for most examples. 
 <!--Furthermore, we have functions that, especially when only a few of

@@ -2,14 +2,14 @@
 
 <Chapter Label="visualisation">
   <Heading>Visualization of the pictures created</Heading>
-  This chapter describes two easy ways to visualize the images created by using the &IntPic; package. Both require &LaTeX; and some &LaTeX; packages, such as <Package>Tikz</Package> and <Package>pgf</Package>, to be installed and working. One of the ways we will describe is almost completely automatic. It makes use of the function <C>Splash</C>, borrowed from the <Package>Viz</Package> package. The other is not so automatic but has the advantage of not requiring other packages, besides the &LaTeX; ones, and should work in any operation system.
+  This chapter describes two easy ways to visualize the images created by using the &IntPic; package. Both require &LaTeX; and some &LaTeX; packages, such as <Package>Tikz</Package> and <Package>pgf</Package>, to be installed and working. One of the ways we will describe is almost completely automatic. It makes use of the function <C>Splash</C>, borrowed from the <Package>Viz</Package> package. The other is not so automatic but has the advantage of not requiring other packages, besides the &LaTeX; ones, and should work in any operating system.
   
   <P />
 <!--  <Section>
     <Heading>Visualization</Heading>-->
     <Section>
       <Heading>Viewing using <Package>Viz</Package></Heading>
-      Producing and displaying a picture from a <C>tikz</C> string <A>tkz</A> may me achieved in a simple way. (Warning: extenvive tests have only been done with Linux.) One just have to type the following:
+      Producing and displaying a picture from a <C>tikz</C> string <A>tkz</A> may be achieved in a simple way. (Warning: extensive tests have only been done with Linux.) One just has to type the following:
     <P />
     <P />
     <Listing Type="IP\_Splash"><![CDATA[
@@ -33,9 +33,9 @@ gap> IP_Splash(tkz,rec(viewer:="okular"));
    </Section>    
     <Section>
       <Heading>Viewing without using <Package>Viz</Package></Heading>
-      This section describes a way to visualize images without sing <Package>Viz</Package>. Besides being useful in the case of not having a working copy of <Package>Viz</Package>, it is rather convenient when the decision of where to save the pictures is made. In this case, you may start your gap session in the desired place, the working directory. Furthermore, if your intention is, for instance, to  include the images in a document, you may just decide the name for the file containing the <C>tikz</C> code and let your document input it.
+      This section describes a way to visualize images without using <Package>Viz</Package>. Besides being useful in the case of not having a working copy of <Package>Viz</Package>, it is rather convenient when the decision of where to save the pictures is made. In this case, you may start your gap session in the desired place, the working directory. Furthermore, if your intention is, for instance, to  include the images in a document, you may just decide the name for the file containing the <C>tikz</C> code and let your document input it.
 
-The glogal variables <C>IP_Preamble</C> and <C>Closing</C> can be used to pruduce a complete &LaTeX; document rather than only the <C>tizk</C> code for the picture. The document may then be processed by using <C>pdflatex</C> and the picture viewed by using some <C>pdf</C> viewer. The <C>pdf</C> produced can be included in a &LaTeX; document instead of the <C>tizk</C> code. In the later case, the code is processed each time the document is processed, which should perhaps be avoided in the case of large images.
+The global variables <C>IP_Preamble</C> and <C>Closing</C> can be used to produce a complete &LaTeX; document rather than only the <C>tizk</C> code for the picture. The document may then be processed by using <C>pdflatex</C> and the picture viewed by using some <C>pdf</C> viewer. The <C>pdf</C> produced can be included in a &LaTeX; document instead of the <C>tizk</C> code. In the latter case, the code is processed each time the document is processed, which should perhaps be avoided in the case of large images.
 <P/>
 Note the use of the <C>preview</C> package, which is used to produce the complete picture without having to pay attention to the paper size nor to crop the image. It is useful for viewing purposes and also to include the <C>pdf</C> file produced in a &LaTeX; document to be processed with <C>pdflatex</C>.
 <Listing Type="Preamble"><![CDATA[      
@@ -80,7 +80,7 @@ The elements of the set
 <M>[1,2,3,4]</M> are highlighted using the third color (blue); those of the set
 <M>[1,2,3]</M> are highlighted using the fourth color (cyan); those of the set
 <M>[1,2]</M> are highlighted using the fifth color (magenta); those of the set
-<M>[1]</M> is highlighted using the sixth color (yellow).
+<M>[1]</M> are highlighted using the sixth color (yellow).
     <P/>
 Let us explain how the six colors used for the cell containing <M>1</M> are distributed: 
 upper left corner -- red;
