@@ -6,7 +6,7 @@
   </Heading>
   <Section>
     <Heading>Available options</Heading>
-    The list of allowed options, some of which already familiar from the examples, can be obtained as follows:
+    The list of allowed options, some of which are already familiar from the examples, can be obtained as follows:
     <Example><![CDATA[
 gap> RecNames(IP_TikzDefaultOptionsForArraysOfIntegers);
 [ "other", "colors", "highlights", "shape_only", "colsep", "rowsep", 
@@ -19,7 +19,7 @@ gap> RecNames(IP_TikzDefaultOptionsForArraysOfIntegers);
          <A>colors</A>: any list of colors (to be used with the &LaTeX; package <Package>xcolor</Package>)
       </Item>
       <Item>
-         <A>highlights</A>: a list of lists of integers -- the elements of the first are colored by using the first color, etc. In cases of elements that appear in more than one list a kind of gradient (made with 4 colors at most) is used to fill the cell; the number may be printed with a fifth color and a sixt color may be used for the border. 
+         <A>highlights</A>: a list of lists of integers -- the elements of the first are colored by using the first color, etc. In cases of elements that appear in more than one list a kind of gradient (made with 4 colors at most) is used to fill the cell; the number may be printed with a fifth color and a sixth color may be used for the border. 
       </Item>
       <Item>
          <A>shape_only</A>: an option to be used when only the shape is important. When <A>true</A> or " " is used, all the nodes are empty; using a symbol, for instance a <M>*</M>, this symbol is printed in all the nodes.  
@@ -129,7 +129,7 @@ rec( allow_adjust_cell_width := "10", cell_width := "30",
         The user may want to change the defaults by editing the file <C>options.gd</C> in the folder <C>gap</C>. The changes are lost whenever any re-installation occurs. It is recommended that in this case a copy is made, although it is not guaranteed that it will work in the next release.
       </Section>
       <Section>
-      <Heading>Ilustrating the use of options</Heading>
+      <Heading>Illustrating the use of options</Heading>
       The next example illustrates the use of the option <C>negatives</C>. The images produced are shown below.
       <Example><![CDATA[
 gap> rg := [-5..23];;
